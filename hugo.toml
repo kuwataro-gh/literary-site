@@ -1,0 +1,29 @@
+baseURL = 'https://kuwataro-gh.github.io/'
+locale = 'ja-jp'
+title = '雑庫'
+
+theme = 'PaperMod'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[[menu.main]]
+identifier = "novels"
+name = "オリジナル"
+url = "/novels/"
+weight = 10
+
+[[menu.main]]
+identifier = "fanfiction"
+name = "二次創作"
+url = "/fanfiction/"
+weight = 20
+
+[[menu.main]]
+identifier = "about"
+name = "プロフィール"
+url = "/about/"
+weight = 30
+
