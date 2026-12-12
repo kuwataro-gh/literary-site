@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>終末の過ごし方 -The world is drawing to an W/end- on 雑庫</title>
-    <link>http://localhost:1313/fanfiction/wend/</link>
+    <link>http://localhost:1313/literary-site/fanfiction/wend/</link>
     <description>Recent content in 終末の過ごし方 -The world is drawing to an W/end- on 雑庫</description>
     <generator>Hugo</generator>
     <language>ja-jp</language>
     <lastBuildDate>Sat, 24 Jun 2000 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/fanfiction/wend/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/literary-site/fanfiction/wend/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>学校で</title>
-      <link>http://localhost:1313/fanfiction/wend/wend02/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/wend/wend02/</link>
       <pubDate>Sat, 24 Jun 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/wend/wend02/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/wend/wend02/</guid>
       <description>&lt;p&gt;
 　ゆうべ、ひとりで聞いたラジオからは、あと三日だという聞くまでもないニュースが流れていた。&lt;br&gt;
 　父も母も友達みんなも、いまさらすぎて話題にしない終末の日付。&lt;br&gt;
@@ -94,9 +94,9 @@
     </item>
     <item>
       <title>日曜の過ごし方</title>
-      <link>http://localhost:1313/fanfiction/wend/wend01/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/wend/wend01/</link>
       <pubDate>Mon, 11 Oct 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/wend/wend01/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/wend/wend01/</guid>
       <description>&lt;p&gt;
 　歌奈を抱いたことを、知裕は後悔していない。&lt;br&gt;
 　夜空が白々と塗られて、否応無くその日が来たことをひとり思い知らされても、後ろめたさや、やましさという類いの感情は湧いてこなかった。&lt;br&gt;

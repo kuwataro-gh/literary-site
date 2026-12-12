@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>雑庫</title>
-    <link>http://localhost:1313/</link>
+    <link>http://localhost:1313/literary-site/</link>
     <description>Recent content on 雑庫</description>
     <generator>Hugo</generator>
     <language>ja-jp</language>
     <lastBuildDate>Thu, 23 Jan 2014 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/literary-site/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>恋の魔法</title>
-      <link>http://localhost:1313/novels/magician/</link>
+      <link>http://localhost:1313/literary-site/novels/magician/</link>
       <pubDate>Thu, 23 Jan 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/magician/</guid>
+      <guid>http://localhost:1313/literary-site/novels/magician/</guid>
       <description>&lt;p&gt;
 　黒い猫。最初に名前をつけそびれた。だからそのまま、ただの猫。ときどきもののはずみで黒ちゃんとか呼んだりもするけれど、とうとう名前をつけずにいる。&lt;br&gt;
 　猫の方は、これは私の名前を知っている。それも初対面からなれなれしさたっぷりに呼んできたからびっくりだった。&lt;br&gt;
@@ -121,9 +121,9 @@
     </item>
     <item>
       <title>霧</title>
-      <link>http://localhost:1313/novels/mist/</link>
+      <link>http://localhost:1313/literary-site/novels/mist/</link>
       <pubDate>Sun, 04 Jun 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/mist/</guid>
+      <guid>http://localhost:1313/literary-site/novels/mist/</guid>
       <description>&lt;p&gt;　二ヶ月後、元和と改元されることになる慶長の二十年五月六日未明、長曾我部右衛門太郎盛親は霧の中にいた。&lt;br&gt;
 　馬上、具足をつけているが兜はかぶらず、わずかに伸びた髪を霧に濡れるままにしている。率いる手勢は五千三百。勇猛で鳴る土佐兵を主体としたこの一隊が、大坂城を発してのち、久宝寺を経て八尾へ向かうべく、あぜ道を東進している。&lt;br&gt;
 　後年、大坂夏の陣として語られる一連の戦いが、すでに始まっている。&lt;br&gt;&lt;/p&gt;
@@ -216,9 +216,9 @@
     </item>
     <item>
       <title>たき火</title>
-      <link>http://localhost:1313/novels/fire/</link>
+      <link>http://localhost:1313/literary-site/novels/fire/</link>
       <pubDate>Thu, 09 Mar 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/fire/</guid>
+      <guid>http://localhost:1313/literary-site/novels/fire/</guid>
       <description>&lt;p&gt;
 　私が小さい頃、父はよく庭でたき火をした。&lt;br&gt;
 　ついでに焼き芋を作ってくれたことも、たびたびあった。そのうちの何度かは、かじったら生焼けだったりしたのだけれど、それもちゃんと焼き直してくれた。&lt;br&gt;
@@ -302,9 +302,9 @@
     </item>
     <item>
       <title>そらの下で</title>
-      <link>http://localhost:1313/fanfiction/evangelion/bluesky/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/misc/bluesky/</link>
       <pubDate>Sat, 04 Mar 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/bluesky/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/misc/bluesky/</guid>
       <description>&lt;p&gt;
 　我が師の恩。そのところで、周りのかなりのやつらがにやにや笑った。&lt;br&gt;
 　俺も笑いそうになって頬がひきつりメガネを落としそうになった。和菓子の音。思えば、担任のじいさんが学園祭の模擬店の煎餅で入れ歯ずらしたのは、いとおしいこの年月、といえなくもない。&lt;br&gt;
@@ -415,9 +415,9 @@
     </item>
     <item>
       <title>デビュー</title>
-      <link>http://localhost:1313/fanfiction/evangelion/iron/iron_b/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_b/</link>
       <pubDate>Sun, 04 Oct 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/iron/iron_b/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_b/</guid>
       <description>&lt;p&gt;
 　張り詰めていた神経がふと途切れてしまったのか、私は部下に声を掛けられるまで気付かなかった。&lt;br&gt;
 「買ってきました」&lt;br&gt;
@@ -540,9 +540,9 @@
     </item>
     <item>
       <title>右手</title>
-      <link>http://localhost:1313/fanfiction/evangelion/tda/tda01/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda01/</link>
       <pubDate>Fri, 12 Jun 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/tda/tda01/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda01/</guid>
       <description>&lt;p&gt;
 　その日が来てもサードインパクトは起こらなかった。人類補完計画も発動されずに終わった。そしてエヴァの敵は使徒ではなくなった。&lt;br&gt;
 &lt;/p&gt;
@@ -628,9 +628,9 @@
     </item>
     <item>
       <title>Silent Night</title>
-      <link>http://localhost:1313/fanfiction/evangelion/iron/iron_c/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_c/</link>
       <pubDate>Thu, 17 Dec 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/iron/iron_c/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_c/</guid>
       <description>&lt;p&gt;
 　陽も落ちたというのに、雑居ビルの立ち並ぶその界隈は、歩くと汗ばむほどだった。&lt;br&gt;
 　年を通して終わらぬ夏というせいもあったが、かててくわえて、クーラーの排気熱やら昼間に熱せられた澱んだ空気が容易に路地を抜け出ないためだった。&lt;br&gt;
@@ -708,9 +708,9 @@
     </item>
     <item>
       <title>弔う</title>
-      <link>http://localhost:1313/fanfiction/evangelion/tda/tda02/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda02/</link>
       <pubDate>Sat, 27 Jun 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/tda/tda02/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda02/</guid>
       <description>&lt;p&gt;
 　お父さんの職場から葉書が届きました。&lt;br&gt;
 　亡くなった人達の合同の慰霊祭をやるのだそうです。&lt;br&gt;
@@ -796,9 +796,9 @@
     </item>
     <item>
       <title>立ち止まらないバースデイ</title>
-      <link>http://localhost:1313/fanfiction/evangelion/iron/iron_d/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_d/</link>
       <pubDate>Tue, 06 Apr 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/iron/iron_d/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/iron/iron_d/</guid>
       <description>&lt;p&gt;
 　忙しいっていうのは、解字っていうのをやってみるとわかるんだけど、心を亡くすということなわけ。&lt;br&gt;
 「忘れてた……」&lt;br&gt;
@@ -892,9 +892,9 @@
     </item>
     <item>
       <title>逃亡者</title>
-      <link>http://localhost:1313/fanfiction/evangelion/tda/tda03/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda03/</link>
       <pubDate>Wed, 19 Aug 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/tda/tda03/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda03/</guid>
       <description>&lt;p&gt;
 「スカート、やめた方がよかったですか、中尉」&lt;br&gt;
 　ちょっと冒険だけどハンドルを握る二尉に中尉と呼び掛ける。この言葉に機嫌がいい時はこの人は更に機嫌をよくするけれど、そうでない時は下手すると殴られる。&lt;br&gt;
@@ -982,9 +982,9 @@
     </item>
     <item>
       <title>Evangelion</title>
-      <link>http://localhost:1313/fanfiction/evangelion/tda/tda04/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda04/</link>
       <pubDate>Thu, 19 Nov 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/tda/tda04/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda04/</guid>
       <description>&lt;p&gt;
 　昼間から鴉が甲高く鳴いている。一羽や二羽じゃない大合唱は、一度気にしだすとうるさいなんてもんじゃない。&lt;br&gt;
 　ここは雑木林の端だから近くに巣でもあるんだろう。私有地じゃなさそうだし証拠写真を市役所に提出したら駆除してくれるかもしれない。だけどそもそも鴉って害鳥だったか、そこんところがうろ覚えだ。&lt;br&gt;
@@ -1096,9 +1096,9 @@
     </item>
     <item>
       <title>人類補完計画</title>
-      <link>http://localhost:1313/fanfiction/evangelion/tda/tda05a/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05a/</link>
       <pubDate>Tue, 25 May 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/tda/tda05a/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05a/</guid>
       <description>&lt;p&gt;
 　指先が目頭をなぞり、流した涙が乾いていたことを知った。&lt;br&gt;
 　泣き続ける力が私には欠けている。&lt;br&gt;
@@ -1211,10 +1211,238 @@
 &lt;/p&gt;</description>
     </item>
     <item>
+      <title>血</title>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05b/</link>
+      <pubDate>Thu, 27 May 1999 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05b/</guid>
+      <description>&lt;p&gt;
+　この変わりようはどうだろう。&lt;br&gt;
+　参号機搬送中に通り過ぎた時は、ごく普通の水田が広がっていたはずだ。&lt;br&gt;
+　わずか一日で、いや、実際には半日かからず、のどかな田園であった場所を戦塵が駆け抜けていった。&lt;br&gt;
+　今では、かつてエヴァンゲリオン参号機であったものの断片が、狂気じみた前衛芸術よろしく赤い組織液を滴らせながらそこかしこに散らばっている。断片といっても大きさはかなりのものだ。軽乗用車ほどもあるものが、しかも特殊装甲に包まれていては、接地の際に数度横転しただけで、そこにある民家を薙ぎ払ってしまう。&lt;br&gt;
+　舗装がひびだらけとなった車道に立つ。&lt;br&gt;
+　見上げるほどに大きい抉り取られた腹部が、脊椎をはみ出させて転がっていた。&lt;br&gt;
+　避難が間に合わず、かつ生き延びた一般市民がいたとすれば、その人間には、こんな物に見入ってしまっている私もまた、気のふれた芸術家によるオブジェの一つと見えてもおかしくはない。&lt;br&gt;
+　かすかに腐臭を含んだ風に顔をしかめた拍子、包帯の下のこめかみが疼いた。&lt;br&gt;
+　部分臨界によるエネルギー開放すら起きた参号機起動実験。その管制室にいたにしては、この程度の軽傷で済んだことを、何者かに感謝すべきなのだろう。ただ、傷はふさがったものの、失血の影響が残っているらしく、軽い立ち眩みのようなものが立つ位置を変えようとするたびに感じられる。&lt;br&gt;
+　だが、私は全てを見届けねばならない。&lt;br&gt;
+　私以外の、誰がやるというのだ。&lt;br&gt;
+　周りで動いているスタッフたちは一つ一つの破片の処置に没頭している。それが許される。しかし私がそれでどうする。私以外に、誰がこの惨劇全体の意味を解き明かすことが出来よう。怪我など理由にしていてはならないのだ。この有り様を見届けねばならない。何一つ見逃してはならない。&lt;br&gt;
+　そうでなくては、ここにいる私は、あまりに無様だ。&lt;br&gt;
+　風が向きを変えた。&lt;br&gt;
+　小さく、足音が、聞こえた。&lt;br&gt;
+「ダミープラグか」&lt;br&gt;
+　足音に続くその声は乾いていた。&lt;br&gt;
+「リツコもとんでもないもの作ってたのね」&lt;br&gt;
+　背後には、淡々と言葉を紡ぐミサトが立っていた。&lt;br&gt;
+　私はこめかみに包帯を、彼女は彼女で片腕を三角巾で吊っている。葛城ミサトと赤木リツコ、三十女が二人して怪我人の体で並んでいては、前衛芸術にもならないだろう。&lt;br&gt;
+　ミサトは三角巾の上からジャケットを羽織っているので、自慢の髪だけでなく、腕を通していない空虚な左袖も、風に揺れていた。&lt;br&gt;
+「もういいの？」&lt;br&gt;
+「休んでらんないのよ」&lt;br&gt;
+　その通りだ。&lt;br&gt;
+　お互い、怪我など、他人の目にどう映るかなど、気にしていられない状況だ。&lt;br&gt;
+　隣に並んだミサトは、含み笑いをして、いった。&lt;br&gt;
+「リツコ、あたしが何でルノーだか、話したっけ？」&lt;br&gt;
+　肩をすくめることさえした。ざっくばらんが地のミサトにしては妙に取り繕った印象を持たざるをえなかった。&lt;br&gt;
+「アメ車、嫌いだから。やっぱメイドインＵＳＡって、品質管理、プアね。車に限ったことじゃないってのが、よく、わかった」&lt;br&gt;
+　そんな冗談ともつかない言葉を残し、ミサトは、ネルフ作戦部長は、だが口調とは裏腹に重い足取りで離れていった。&lt;br&gt;
+　敗者の背だった。&lt;br&gt;
+　人のことなどいえないが。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　盆地であるためか、旧世紀に失われた秋を思わせる性急な日暮れだった。&lt;br&gt;
+　山の奥へと沈む太陽には、水平線や地平線に消えるそれとは、また別種の美しさがある。日没直後、輝く稜線に縁取られた黒い山並みが作る光景は、息をのむほどに美しかった。子供だった頃、そこには四季の彩りもあった。&lt;br&gt;
+　今、一帯は投光器による白色光に満ち、夕暮れの趣も味わうことはかなわないまま夜となっていた。回収、洗浄作業は夜を徹して行われるはずで、星を見ることなく朝を迎えることになるだろう。&lt;br&gt;
+　全てが順調に運んでいたならばどうだったろうか。起動実験が終了すれば、さっさと松代から第三新東京市に取って返したはずで、野辺山などに立ち寄って日没や星空を田園で見る機会は、やはり無かったろう。&lt;br&gt;
+　撃破された二機と小破の一機のエヴァ、それら全ては戦闘終了後、直ちに本部へ戻された。&lt;br&gt;
+　それはミサトもわかっているはずだ。&lt;br&gt;
+　私はともかく、ミサトがまだこの野辺山に留まっているのは理由に乏しい。責任を感じて残留したのであるならば、それは作戦部長として適切とはいえない態度だ。責任ならば精神的肉体的に打撃を受け本部へと直帰した、零号機、初号機、弐号機パイロットに感じるべきであって、既に死んだ参号機パイロットに対して義理立てしている暇は無いはずだ。&lt;br&gt;
+「ミサト」&lt;br&gt;
+　分析機器の端末を持ち込んだ作戦指揮車は、二人でも手狭だった。&lt;br&gt;
+「腕、痛む？」&lt;br&gt;
+　ミサトは小さく首を横に振った。&lt;br&gt;
+　お互い、そんな意味の無いことを繰り返すだけだった。&lt;br&gt;
+　ミサトは、私がそうであるように、胸の内を吐き出せば止まらなくなることを恐れているのだろうか。&lt;br&gt;
+　当たり障りのないことを話すうちにも、調査報告は狭い車内に刻々と届けられた。&lt;br&gt;
+　最も衝撃的であったのは参号機パイロットの死体が存在したということだ。制御を外れてからはモニタリングすら受け付けなかったということなので、パイロットの肉体は量子状態にあるものとばかり思っていたのだが。どうやらこの件は不慮の事故では済まなくなりつつある。&lt;br&gt;
+「鈴原くん、何を見たのかしらね」&lt;br&gt;
+　そのミサトの声は、依然乾いたままだった。&lt;br&gt;
+　私としては、答えようのない問いだ。&lt;br&gt;
+「死亡時刻、わかった？」&lt;br&gt;
+　死の定義によるとしか答えようがなかった。&lt;br&gt;
+「なら、いいかえるわ。戦闘時、彼に意識があった可能性は？」&lt;br&gt;
+「否定する材料は無いわ」&lt;br&gt;
+「そう……」&lt;br&gt;
+　一切の交信に応じることなく三機のエヴァに対して参号機が戦闘に入ったというだけでは、否定材料には弱い。&lt;br&gt;
+　一方、肯定する材料としては、そのエントリープラグが初号機によって握り潰されるまでパイロットの生命活動は維持されていたという検死報告がある。これを弱いと見るかは微妙なところだ。&lt;br&gt;
+　口を開きかけたミサトだが、入ってきた一人のスタッフの姿に、再び口をつぐんだ。&lt;br&gt;
+　そのスタッフが持ち込んできたのは、参号機エントリープラグ挿入口に付着していた粘質のポリマーの暫定的な分析結果だった。結果は、重合度が若干異なることを除けば、第四使徒から得た組織と構造が一致しているというものだった。&lt;br&gt;
+　予想された結果ではあった。&lt;br&gt;
+　碇ユイのケースとは異なり、パイロットの死体が残っていたのだ。コアとの適性などで片付けられる問題ではない。&lt;br&gt;
+「十三番目の使徒ということね」&lt;br&gt;
+　そして、エヴァの原形が使徒であるとはいえ、そう易々と先祖帰りなど起きるはずが無い。&lt;br&gt;
+　何かが、為されたはずだ。&lt;br&gt;
+「最初からわかってるわよ、そんなこと」&lt;br&gt;
+　そういって、ミサトは作業台に積まれたプリントアウトを掴み上げた。&lt;br&gt;
+　乾いていた声色の底に憤りが垣間見えた。&lt;br&gt;
+「いつ、どこから来たかよ、問題は」&lt;br&gt;
+　そう、その通り。&lt;br&gt;
+　そして、その上で問うべきは、どの時点で発見されねばならなかったかであろう。&lt;br&gt;
+　それが、使徒に乗っ取られた参号機のパイロットであった少年鈴原トウジの死に対し、Ｅ計画を預る私が負うべき責任なのだろう。&lt;br&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>命の選択を</title>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05c/</link>
+      <pubDate>Tue, 25 May 1999 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/tda/tda05c/</guid>
+      <description>&lt;p&gt;
+　小さな端末が戦況を伝えた。&lt;br&gt;
+「エヴァシリーズ、全機沈黙っ」&lt;br&gt;
+　それを読み上げるオペレーターの声に限らず、皆の顔には一様に死地を脱した安堵と生への悦びが、表れていた。&lt;br&gt;
+　私は、どうだろう。&lt;br&gt;
+「初号機へ……残った全チャネルで停止命令。受信を確認するまで続けて」&lt;br&gt;
+　声を上擦らせることもなく、指示が出せた。&lt;br&gt;
+　ただ、疲労は隠せなかった。&lt;br&gt;
+　そして悦びを表すことも出来なかった。&lt;br&gt;
+「残った侵入者は」&lt;br&gt;
+「最後の映像からは、第七層ルート４７から５０にかけて孤立した一個小隊ほどが確認されてます。それ以外は撤退した模様」&lt;br&gt;
+「その部隊の退路は」&lt;br&gt;
+「残ってません。シャッターのロックは生きてます。気密閉鎖可能です」&lt;br&gt;
+「よせ」&lt;br&gt;
+　と、私の代わりに、はやるオペレーターを押し止めたのは、この場ではただひとり私以上の権限を持つ、冬月副司令だった。&lt;br&gt;
+「投降を勧告しろ」&lt;br&gt;
+「しかし、こいつらは」&lt;br&gt;
+「投降を勧告しろ」&lt;br&gt;
+　苛立つ副司令が繰り返すと、渋々ながらそのオペレーターは従った。&lt;br&gt;
+　なんと人間とは状況に支配される生物であることか。&lt;br&gt;
+　勝利を手にしたと知った途端、これだ。&lt;br&gt;
+　既に銃声は無い。&lt;br&gt;
+　火焔と銃弾に引き裂かれた本部内に残されたものは死体。&lt;br&gt;
+　その全てがネルフの人間のものだった。戦自の撤退は、さすがというべきか、閉鎖隔壁の迷路の中に孤立した一個小隊を除けば、死体や負傷者を遺棄することなく行われていた。&lt;br&gt;
+　普段はオペレーターたちの座る席に腰を下ろす。この席のコンソールは銃架代わりに使われていたので、もう用をなさない。&lt;br&gt;
+　背中が背もたれに触れるという、ただそれだけのことが、一気に私を脱力させた。同時に、着ている白衣が擦り切れ、汚れていることにも、気付いた。私も銃火という状況に支配されていたのは同じらしく、気にすることもなかった硝煙や喧騒が、今は気になり始めている。自分がなぜこのような所にいるのか、なぜこのような所でまだ生きているのか、今ようやく悔い始めている。&lt;br&gt;
+　着替えたい、と思った。&lt;br&gt;
+　爆破された発令所の壁を眺めていると、疲れたかね、という副司令の声が背後から聞こえた。&lt;br&gt;
+　私はこれまでの人生でこれほど疲れたことはない。それは確かだ。&lt;br&gt;
+「ええ、少し」&lt;br&gt;
+　最後のサルベージ体を記憶矯正で歪めてしまった私が、今し方まで状況に追われるように実行していたのはＭＡＧＩによる反攻であり、結局はネルフの一員としての行動だ。&lt;br&gt;
+　皆は私に礼すら述べている。&lt;br&gt;
+　その声が、どこか遠い。&lt;br&gt;
+　全てが徒労のような気がする。&lt;br&gt;
+「赤木博士。初号機、停止を確認しました」&lt;br&gt;
+「そう……」&lt;br&gt;
+　独房の中では、何度考えても、ネルフは滅びるべきだという結論を変えられなかった。&lt;br&gt;
+　侵入した戦自部隊の攻撃にさらされる中で懇願された時は、死に怯え引き攣った顔の並ぶ前では、協力を拒むことは出来なかった。&lt;br&gt;
+　どちらが正しかったのだろう。&lt;br&gt;
+　周りの人間が勝利を悦ぶ一方で、私の中を、徒労感だけがとめどなく広がってゆく。&lt;br&gt;
+「赤木君」&lt;br&gt;
+　再び副司令が私を呼んだ。&lt;br&gt;
+　妙な図式になっていることに思い至った。私が座る横で、副司令にある人物が立ったままでいる。&lt;br&gt;
+「ご苦労だが、もう一仕事、頼む」&lt;br&gt;
+「復旧作業ですか」&lt;br&gt;
+「そうなのだが……」&lt;br&gt;
+　目配せに従い、負傷者の呻き声のこだまする通路へと出た。&lt;br&gt;
+　副司令の指示とは、ＭＡＧＩについてだった。&lt;br&gt;
+「中核部の自律モードを解いてもらいたい。これは君にしかできないからな」&lt;br&gt;
+「当面、任せておいても問題は無いと思いますが」&lt;br&gt;
+　副司令は、声をひそめて、いった。&lt;br&gt;
+「ジオフロント管理機構群の一部がコントロール不能になっている」&lt;br&gt;
+「一部とは」&lt;br&gt;
+「輸送システムだ」&lt;br&gt;
+　その意味を解するまでに数秒の時間がかかってしまった。&lt;br&gt;
+　私の思考は、疲労のせいでか、緩慢なものになっているらしい。&lt;br&gt;
+「つまり、戦自の侵入に際して占拠破壊された箇所以外で、ということですか」&lt;br&gt;
+「そうだ。物理的に破壊された形跡が無いにもかかわらず、こちらのコントロールを拒んでいる箇所がある。この有り様だ。とても人手は割けん。ＭＡＧＩを通して何が起きているのかを確認してほしい」&lt;br&gt;
+　そのためだけにＭＡＧＩの張り巡らした防壁を解除する必要がある問題。私の思い当たることは、一つしかなかった。&lt;br&gt;
+「司令は、どこに」&lt;br&gt;
+「ダミープラントに向かったのだが……」&lt;br&gt;
+　言葉を濁し、副司令は首を横にした。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　第二発令所周辺だけは積極的にネルフも応戦、防御につとめたため、最も戦闘が熾烈だった。&lt;br&gt;
+　それゆえ、犠牲者の数も、破壊の跡も、目を覆いたくなるようなものだった。&lt;br&gt;
+　とりあえずの措置ということで、防水シートを被せて並べられた犠牲者の中には、名札で判断するに、よく知った部下もいた。&lt;br&gt;
+　彼ら彼女らに死をもたらした者の中には、私、赤木リツコも含まれている。&lt;br&gt;
+　私の中では、恥さえも鈍磨するものなのか、死体から目を背けてＭＰＵブースへと歩いていくことが出来てしまった。&lt;br&gt;
+　防壁群を飛び越えて中核部と結線するべく、再びケーブルの絡み合ったブロックへと足を踏み入れる。&lt;br&gt;
+　黒光りするカバーに覆われたＭＰＵ。通路に並べられていた人間たちは、この中に構築された、ＭＡＧＩという母の人格を移植したプログラムを守るために死んだともいえる。&lt;br&gt;
+　端末を開き、ＭＡＧＩとの対話を開始した。&lt;br&gt;
+　ジオフロント管理機構を診断せよ、との要求に対する回答は、数多くの破損箇所の報告だった。その大部分が修復不可能だった。ならば輸送システムの問題も、そのものに加えて、コントロールユニット全体が同様に深刻な損傷を受けたとすれば、説明は可能だが。&lt;br&gt;
+　しかし、確率的には考えにくい。&lt;br&gt;
+　ならば。&lt;br&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>猫と使徒</title>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/misc/eshort17/</link>
+      <pubDate>Mon, 26 Jan 2004 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/misc/eshort17/</guid>
+      <description>&lt;p&gt;
+　きのう、下校途中に見た、車道の側溝にいた小猫。&lt;br&gt;
+　体はんぶんくらいに黒っぽく血がこびりついていて、足は変な具合に宙ぶらりんになったまま、ぴくりとも動かずに固まって。あれはたぶん、もう何度も車にはねられちゃったりしていて、文句なく死体。&lt;br&gt;
+「どうしたの、アスカ」&lt;br&gt;
+　じゃんけん三連敗でカバン持ちしっぱなしのシンジが声をかける。なんでもないわと首をふって、一緒に家に。あれから二十七時間と三十五分と少し。いまは目の前に使徒。戦闘配置。弐号機のエントリープラグのＬＣＬの揺り篭につつまれながら繰り返し繰り返し思い出してる猫猫猫の死体死体死体死体死体死死死体死死死体体死。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　ときどき泡が泳ぐ。&lt;br&gt;
+　肺にＬＣＬが充填されているのだから呼吸に不要なはずのエア。つまりは私の息が乱れている証拠だ。モニターしてる人間たちにはもうわかっているんだろう。呼吸が乱れている。私は動揺している。Ａ１０シンクロナイゼーションもおそらくは。&lt;br&gt;
+「弐号機、状況」&lt;br&gt;
+「弐号機より発令所。状況。空中目標に変化なし。地表目標に変化なし。もう、変化なさすぎよ。動いてないもの。太陽が動いてるのに。影のクセに」&lt;br&gt;
+　声に出すことで気持ちが少し静まる。ダンケ、ミサト。&lt;br&gt;
+「了解。警戒続けて。がんばってね、アスカ」&lt;br&gt;
+「ヤー」&lt;br&gt;
+　猫の死体。血のかたまり。目に焼きついて離れない。心拍数がふらついてる。&lt;br&gt;
+　私たちは殺してきた。死にそうにながらも殺してきた。天使。使徒。エイリアン。名前なんかどうだっていい。とにかく敵。エヴァでなきゃ相手にできない敵。その敵ってのは、それはそれは強くって、なに考えてんだかわっかんないやつで、攻撃力とか防御力とかいう前に見てくれ自体が謎なぞナゾで。&lt;br&gt;
+　それでもって今回は極めつきだと思う。&lt;br&gt;
+　これまでみたく殺せるのかわかんない。&lt;br&gt;
+　空中に浮かんでる直径三十メートル以上はある球形。それが影。その下、地面にでろっと広がってる影としかいいようのないもの。それが本体。理屈はわかる。超四次元体の三次元切片。文句つけてもしょうがない。でも、だからって取りこまれてもいいのかっていうと、それは違う。違うはず。バカシンジの乗ってる初号機が取りこまれたまま十八時間。ああもうなんで。次元が違うっていうのはこういうこと。使徒からすればバカらしくってしょうがないんだろう、そんなことまで考えて、泡が泳ぐ。&lt;br&gt;
+　時空あわせてようやく四つのミンコフスキとはワケが違うマジでマジな超四次元体。そんなものが実際にあるなんて、その切片が目の前にあるってのに、いまでもやっぱり信じられない。地平線をブッ飛んだ相対論的事象ってのが、エヴァとおんなじくらいのサイズで、目の前に静止してるなんて。悪夢。ここにこいつを存在させているエネルギー総量がどんだけのものなのか。悪夢。エヴァが強いっていったって、しょせんはニュートン近似で片付く物理。ＴＮＴ換算できる桁の破壊力。そんなんじゃぜんぜん足りない。リツコはわかっているはずだ。ミサトだって、たぶん。Ｎ２爆弾９９２発で足りるかも怪しい話。だいたい１０００発ブチ込んだからって３桁増えるわけじゃなし。それでも戦闘配置は爆撃開始まで継続される。そしてＮ２攻撃が開始される。もう初号機のことなんて誰も気にする余裕はない。とにかく使徒を殺さなきゃって。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　死体になった猫。&lt;br&gt;
+　死体を死体で済ませられない惣流・アスカ・ラングレー。&lt;br&gt;
+　死体になる瞬間が、死体になんかなったこともないくせに繰り返し繰り返し死死死死死。&lt;br&gt;
+　自分で死体になったことはないけれど、他人の死体は見たことある。&lt;br&gt;
+　私が関わったといえるのもたくさんある。オーバー・ザ・レインボーで日本に移送されるときの遭遇戦。あのときは国連軍の水兵たちが行方不明になったり死んだりした。防水布にくるまれた死体を遠目に見た。ドイツ支部での最初のエヴァ弐号機起動試験。筐体装着がまにあわなくって外部に置いていたジェネレーターが暴走して。ガス中毒で死者が出た。このときはお葬式で何本もお花をあげた。私がエヴァのパイロットに選ばれた日。あの日、ママは精神病院で、私に何もいわずに死んでいた。首をつったママの第一発見者が私。&lt;br&gt;
+　泡が泳ぐ。&lt;br&gt;
+　どうして忘れられないのよ。あんなのただの死体でしょう。猫の死体の。ママの死体の。ちくしょうちくしょうちくしょう。&lt;br&gt;
+　わかってる。私は動揺している。死ぬかもしれないということに動揺している。なんのための訓練だったってのよ、もう。&lt;br&gt;
+　使徒だっていう、あのケタちがいのイカれたボール。見上げるしかない高次元体。圧倒される巨大な無機質。黒い影。ねえ、小猫ちゃん、あなたが轢かれるときってどうだった？　どうしようもない運動エネルギーが目の前に顕現したときってどうだった？&lt;br&gt;
+　私はね、こわかった。&lt;br&gt;
+　泣いたりなんかしなかったけど、誰にもいわずにいたけれど、ドアをあけたあの瞬間、ママが天井からぶら下がっているのを見たときは、かわいそうとか悲しいっていう前に、やっぱりどうしようもなくこわかった。&lt;br&gt;
+　ママのかたちをした、ママじゃないものが、目の前にあるのがこわかった。&lt;br&gt;
+　どうしようもないものが私を押しつぶそうと迫ってくるようでこわかった。&lt;br&gt;
+　そしていま、ＡＴフィールドだとか一万二千枚の特殊装甲だとかそんなものなんてまったく関係なしに、エヴァそのものを取りこんじゃったりしている三次元切片を前にして、エヴァもネルフも血塗れになるしかない猫以下だ。&lt;br&gt;
+　惣流・アスカ・ラングレーなんて、猫の耳の裏の蚤。&lt;br&gt;
+　シンジが心配、それもある。自分の弱さが情けない、それもある。だけど、やっぱり抑えられない、どうしようもないこわさ。&lt;br&gt;
+　どうしたらいいんだろう。&lt;br&gt;
+　どうしようもないときに限って、ぐるぐるとつきまとって離れない言葉。&lt;br&gt;
+　どうしようどうしようどうしよう。恐怖のはざま、ＬＣＬにこぼしてしまうエアのように、浮かんでは消えてゆく。&lt;br&gt;
+「弐号機、状況」&lt;br&gt;
+「弐号機より発令所。状況に変化無し。警戒続行」&lt;br&gt;
+「了解。がんばって、アスカ、もうすぐよ」&lt;br&gt;
+　ああ。&lt;br&gt;
+　もうすぐ。&lt;br&gt;
+　シンジが死ぬ。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　そして役にも立たない一万二千枚の特殊装甲に包まれたエヴァンゲリオン弐号機の中で私が震えるしかできないでいるうちに状況は急転した。&lt;br&gt;
+　Ｎ２弾頭使用直前、まるで卵の殻かなにかのように次元の断絶をぶちやぶるという、あらゆる物理法則を鼻で笑うようなやりかたで、初号機とシンジは帰還した。&lt;br&gt;
+　初号機は無事だった。シンジは生きていた。ネルフは勝った。使徒に勝った。人類はまたも危機を乗り越えた。&lt;br&gt;
+　だから。&lt;br&gt;
+「わたし……、こんなのに乗ってるの……」&lt;br&gt;
+　いまはエヴァがこわい。&lt;br&gt;
+「どうしたの、アスカ」&lt;br&gt;
+　学校への道すがら、カバン持ちしてるシンジが問い掛ける。&lt;br&gt;
+　アタシ、エヴァもシンジもなにもかもがこわいのよ。&lt;br&gt;
+　などということが口にだせるわけもなく、ただ首を振って、なんでもないわとやり過ごした。&lt;br&gt;
+　使徒とのてんやわんやのあいだに猫の死体も片付けられてしまっていた。&lt;br&gt;
+　アスファルトにかすかに赤いシミひとつ。&lt;br&gt;
+&lt;/p&gt;&lt;p&gt;
+　end&lt;br&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>スケッチ：コウライ・ミキ</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pds02/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pds02/</link>
       <pubDate>Mon, 27 Apr 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pds02/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pds02/</guid>
       <description>&lt;p&gt;
 　出撃前にいわれた言葉をミキは思い出した。&lt;br&gt;
 　──手袋をはめているって感じたらそれは気が散ってる証拠よ──&lt;br&gt;
@@ -1283,9 +1511,9 @@
     </item>
     <item>
       <title>スケッチ：ライザ・モリーナ</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pds01/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pds01/</link>
       <pubDate>Sun, 14 Feb 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pds01/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pds01/</guid>
       <description>&lt;p&gt;
 　瓦礫の続くだけに変わってしまった街の跡を歩くうちに、ふと金色の反射光が目に入り、ライザは立ち止まった。&lt;br&gt;
 　屋根を葺いていたであろう、えんじ色のスレート板の破片の散らばる中に、それはあった。彼女の腕ほどの太さと長さの棒であった。埃をはらうとすぐに磨かれた金色の地肌が見えた。&lt;br&gt;
@@ -1361,9 +1589,9 @@
     </item>
     <item>
       <title>スケッチ：エリィ・スノウ</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pds03/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pds03/</link>
       <pubDate>Mon, 31 Jan 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pds03/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pds03/</guid>
       <description>&lt;p&gt;
 　大きな揺れがエリィを過去の夢から現実へと引き戻した。&lt;br&gt;
 　Ｃ５５６輸送機のカーゴ部分を区切って前半分だけを人間用に手っ取り早く改装した、旅客機とはとても呼べないような代物。鼓膜以前に薄っぺらなシートがエンジンのうなりを直接届けてくれる空間に、雑多な部隊の人間たちにまじって第一七七特務大隊の一員としている自分。&lt;br&gt;
@@ -1426,9 +1654,9 @@
     </item>
     <item>
       <title>スケッチ：ミチコ・ネイデル</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pds04/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pds04/</link>
       <pubDate>Mon, 12 Nov 2001 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pds04/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pds04/</guid>
       <description>&lt;p&gt;
 　短い夏が過ぎようとしていた。天使海の流氷は例年よりも多いという予報だった。漁師たちが冬の支度に入る時期だ。結氷する前に漁船を陸に揚げる必要がある。さらに別の遠洋船を持っているなら、それで長い漁に出ることになる。そうでなければ、海の氷が融けるまで、村の斡旋する仕事しかない。凍土の中に敷設されたパイプラインの維持管理という、きつい割に収入にはならない仕事だ。&lt;br&gt;
 　ミチコ・ネイデルはゆっくりと紫煙を吐いた。低い太陽が煙で汚れた。第三アルハサ村の冷たい潮風が煙をはらい、ついで防波堤の内側に立っていた彼女の鼻先をしびれさせもした。&lt;br&gt;
@@ -1497,9 +1725,9 @@
     </item>
     <item>
       <title>Mission Failure</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pd01/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pd01/</link>
       <pubDate>Tue, 25 Jan 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pd01/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pd01/</guid>
       <description>&lt;p&gt;
 　待機所にひとり棋譜を眺めているのはドールズのメンバー、ファン・クァンメイだった。&lt;br&gt;
 　二十平方メートル程度のその空間に、小さな端末を置いた机とパイプ椅子が数脚あるだけで、身長五フィート半といったところの彼女でも少々手狭に感じられる。&lt;br&gt;
@@ -1582,9 +1810,9 @@
     </item>
     <item>
       <title>捕虜</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pd02/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pd02/</link>
       <pubDate>Wed, 27 May 1998 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pd02/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pd02/</guid>
       <description>&lt;p&gt;
 　聞き間違いかと耳を疑ってしまったが、確かにヤオ・フェイルン隊長の指示は作戦の失敗を告げるものだった。&lt;br&gt;
 「各機、後退」&lt;br&gt;
@@ -1722,9 +1950,9 @@
     </item>
     <item>
       <title>演習</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pd03/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pd03/</link>
       <pubDate>Fri, 02 Jul 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pd03/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pd03/</guid>
       <description>&lt;p&gt;
 　ハンガーの中は、かなり音の反響がある。&lt;br&gt;
 　だから出撃直前の喧燥や、あるいは帰投直後の殺気立った混乱の最中ならばいっそう喧しく感じられて然りだが、なぜかそういう時は気の昂ぶりからか周りの物音になど構っていられないものだ。&lt;br&gt;
@@ -1806,9 +2034,9 @@
     </item>
     <item>
       <title>ワイアーカッター</title>
-      <link>http://localhost:1313/fanfiction/powerdolls/pd04/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/powerdolls/pd04/</link>
       <pubDate>Thu, 27 Jan 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/powerdolls/pd04/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/powerdolls/pd04/</guid>
       <description>&lt;p&gt;
 　サンサルバドルをめぐる戦いは、反政府勢力ジアスの勝利に終わろうとしていた。&lt;br&gt;
 　パネー州平原部における交通の要衝であると同時に、惑星開拓初期から集積された重工業生産基盤が存在する戦略的価値の極めて高いこの都市の防衛に、オムニ連合政府は約三万の兵士の血を注ぎ込み、ジアスに対してほぼ同等の犠牲を強い、そして敗れた。&lt;br&gt;
@@ -1897,9 +2125,9 @@
     </item>
     <item>
       <title>学校で</title>
-      <link>http://localhost:1313/fanfiction/wend/wend02/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/wend/wend02/</link>
       <pubDate>Sat, 24 Jun 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/wend/wend02/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/wend/wend02/</guid>
       <description>&lt;p&gt;
 　ゆうべ、ひとりで聞いたラジオからは、あと三日だという聞くまでもないニュースが流れていた。&lt;br&gt;
 　父も母も友達みんなも、いまさらすぎて話題にしない終末の日付。&lt;br&gt;
@@ -1981,9 +2209,9 @@
     </item>
     <item>
       <title>日曜の過ごし方</title>
-      <link>http://localhost:1313/fanfiction/wend/wend01/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/wend/wend01/</link>
       <pubDate>Mon, 11 Oct 1999 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/wend/wend01/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/wend/wend01/</guid>
       <description>&lt;p&gt;
 　歌奈を抱いたことを、知裕は後悔していない。&lt;br&gt;
 　夜空が白々と塗られて、否応無くその日が来たことをひとり思い知らされても、後ろめたさや、やましさという類いの感情は湧いてこなかった。&lt;br&gt;

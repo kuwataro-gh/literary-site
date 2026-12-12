@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>短編作品集 on 雑庫</title>
-    <link>http://localhost:1313/fanfiction/evangelion/misc/</link>
+    <link>http://localhost:1313/literary-site/fanfiction/evangelion/misc/</link>
     <description>Recent content in 短編作品集 on 雑庫</description>
     <generator>Hugo</generator>
     <language>ja-jp</language>
     <lastBuildDate>Mon, 26 Jan 2004 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/fanfiction/evangelion/misc/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/literary-site/fanfiction/evangelion/misc/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>そらの下で</title>
-      <link>http://localhost:1313/fanfiction/evangelion/misc/bluesky/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/misc/bluesky/</link>
       <pubDate>Sat, 04 Mar 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/misc/bluesky/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/misc/bluesky/</guid>
       <description>&lt;p&gt;
 　我が師の恩。そのところで、周りのかなりのやつらがにやにや笑った。&lt;br&gt;
 　俺も笑いそうになって頬がひきつりメガネを落としそうになった。和菓子の音。思えば、担任のじいさんが学園祭の模擬店の煎餅で入れ歯ずらしたのは、いとおしいこの年月、といえなくもない。&lt;br&gt;
@@ -123,9 +123,9 @@
     </item>
     <item>
       <title>猫と使徒</title>
-      <link>http://localhost:1313/fanfiction/evangelion/misc/eshort17/</link>
+      <link>http://localhost:1313/literary-site/fanfiction/evangelion/misc/eshort17/</link>
       <pubDate>Mon, 26 Jan 2004 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/fanfiction/evangelion/misc/eshort17/</guid>
+      <guid>http://localhost:1313/literary-site/fanfiction/evangelion/misc/eshort17/</guid>
       <description>&lt;p&gt;
 　きのう、下校途中に見た、車道の側溝にいた小猫。&lt;br&gt;
 　体はんぶんくらいに黒っぽく血がこびりついていて、足は変な具合に宙ぶらりんになったまま、ぴくりとも動かずに固まって。あれはたぶん、もう何度も車にはねられちゃったりしていて、文句なく死体。&lt;br&gt;

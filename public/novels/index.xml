@@ -2,17 +2,17 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>オリジナル作品 on 雑庫</title>
-    <link>http://localhost:1313/novels/</link>
+    <link>http://localhost:1313/literary-site/novels/</link>
     <description>Recent content in オリジナル作品 on 雑庫</description>
     <generator>Hugo</generator>
     <language>ja-jp</language>
     <lastBuildDate>Thu, 23 Jan 2014 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/novels/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/literary-site/novels/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>恋の魔法</title>
-      <link>http://localhost:1313/novels/magician/</link>
+      <link>http://localhost:1313/literary-site/novels/magician/</link>
       <pubDate>Thu, 23 Jan 2014 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/magician/</guid>
+      <guid>http://localhost:1313/literary-site/novels/magician/</guid>
       <description>&lt;p&gt;
 　黒い猫。最初に名前をつけそびれた。だからそのまま、ただの猫。ときどきもののはずみで黒ちゃんとか呼んだりもするけれど、とうとう名前をつけずにいる。&lt;br&gt;
 　猫の方は、これは私の名前を知っている。それも初対面からなれなれしさたっぷりに呼んできたからびっくりだった。&lt;br&gt;
@@ -121,9 +121,9 @@
     </item>
     <item>
       <title>霧</title>
-      <link>http://localhost:1313/novels/mist/</link>
+      <link>http://localhost:1313/literary-site/novels/mist/</link>
       <pubDate>Sun, 04 Jun 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/mist/</guid>
+      <guid>http://localhost:1313/literary-site/novels/mist/</guid>
       <description>&lt;p&gt;　二ヶ月後、元和と改元されることになる慶長の二十年五月六日未明、長曾我部右衛門太郎盛親は霧の中にいた。&lt;br&gt;
 　馬上、具足をつけているが兜はかぶらず、わずかに伸びた髪を霧に濡れるままにしている。率いる手勢は五千三百。勇猛で鳴る土佐兵を主体としたこの一隊が、大坂城を発してのち、久宝寺を経て八尾へ向かうべく、あぜ道を東進している。&lt;br&gt;
 　後年、大坂夏の陣として語られる一連の戦いが、すでに始まっている。&lt;br&gt;&lt;/p&gt;
@@ -216,9 +216,9 @@
     </item>
     <item>
       <title>たき火</title>
-      <link>http://localhost:1313/novels/fire/</link>
+      <link>http://localhost:1313/literary-site/novels/fire/</link>
       <pubDate>Thu, 09 Mar 2000 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/novels/fire/</guid>
+      <guid>http://localhost:1313/literary-site/novels/fire/</guid>
       <description>&lt;p&gt;
 　私が小さい頃、父はよく庭でたき火をした。&lt;br&gt;
 　ついでに焼き芋を作ってくれたことも、たびたびあった。そのうちの何度かは、かじったら生焼けだったりしたのだけれど、それもちゃんと焼き直してくれた。&lt;br&gt;
