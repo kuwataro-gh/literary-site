@@ -13,4 +13,4 @@ title: "POWER DoLLS（パワードール）"
 なお「ワイアーカッター」の作戦状況は元ネタ PowerDolls2 での同名の第３のミッションに準じてます。
 
 
-元ネタゲームについてはこちら参照 https://www.kogado.com/sw/contents/usagi/pd_map.htm 
+元ネタゲームについてはこちら参照→ https://www.kogado.com/sw/contents/usagi/pd_map.htm 
