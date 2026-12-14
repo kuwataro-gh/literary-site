@@ -1,0 +1,61 @@
+.post-title {
+    text-align: center;
+    font-family:
+        "BIZ UDPMincho",
+        "Hiragino Mincho ProN",
+        "Yu Mincho",
+        "YuMincho",
+        serif;
+}
+
+.post-subtitle {
+    text-align: center;
+    font-size: 0.95rem;
+    color: #777;
+    margin-top: -0.8rem;
+    margin-bottom: 2rem;
+}
+
+.page-heade{
+    font-family:
+        "BIZ UDPMincho",
+        "Hiragino Mincho ProN",
+        "Yu Mincho",
+        "YuMincho",
+        serif;
+}
+.entry-header{
+    font-family:
+        "BIZ UDPMincho",
+        "Hiragino Mincho ProN",
+        "Yu Mincho",
+        "YuMincho",
+        serif;
+}
+.entry-content{
+    font-family:
+        "BIZ UDPMincho",
+        "Hiragino Mincho ProN",
+        "Yu Mincho",
+        "YuMincho",
+        serif;
+}
+.post-content {
+    font-family:
+        "BIZ UDPMincho",
+        "Hiragino Mincho ProN",
+        "Yu Mincho",
+        "YuMincho",
+        serif;
+}
+
+.post-content p {
+    margin-bottom: 1.2em;
+}
+
+.post-content hr {
+    border: none;
+    text-align: center;
+    margin: 3em 0;
+}
+
