@@ -1,6 +1,6 @@
 ---
 title: "約束"
-weight: 1160
+weight: 1140
 date: 2000-08-04
 ---
 
