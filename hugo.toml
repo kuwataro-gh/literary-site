@@ -4,6 +4,8 @@ title = '雑庫'
 
 theme = 'PaperMod'
 
+pagination.pagerSize = 20
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
