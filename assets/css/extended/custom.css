@@ -59,3 +59,27 @@
     margin: 3em 0;
 }
 
+
+/* ライトモードの配色 */
+
+:root {
+    --theme: #f8f6f0;
+    --entry: #fdfcf8;
+    --primary: #292724;
+    --secondary: #68645e;
+    --tertiary: #d8d2c8;
+    --content: #302d29;
+    --border: #ded9d0;
+}
+
+/* ダークモードの配色 */
+
+.dark {
+    --theme: #211f1c;
+    --entry: #2c2925;
+    --primary: #e8e2d8;
+    --secondary: #b0a99e;
+    --tertiary: #514c45;
+    --content: #ddd6ca;
+    --border: #454039;
+}
